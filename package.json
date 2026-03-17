@@ -1,0 +1,51 @@
+{
+  "name": "shade-match-india",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "setup": "pnpm prisma generate",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "pnpm lint:web && pnpm lint:format",
+    "lint:web": "next lint",
+    "lint:format": "prettier --check .",
+    "format": "prettier --write .",
+    "test": "pnpm test:unit && pnpm test:api",
+    "test:unit": "vitest run tests/recommendation-engine.test.ts tests/catalog-utils.test.ts tests/seed-integrity.test.ts tests/foundation-catalog.test.ts tests/foundation-normalization.test.ts tests/concealer-catalog.test.ts tests/concealer-normalization.test.ts tests/concealer-matching.test.ts tests/lipstick-catalog.test.ts tests/lipstick-normalization.test.ts tests/lipstick-matching.test.ts tests/blush-normalization.test.ts tests/blush-rollout-fixtures.test.ts tests/blush-swatch.test.ts tests/catalog-ingestion-normalize.test.ts tests/catalog-ingestion-adapters.test.ts tests/catalog-source-priority.test.ts tests/catalog-merge-resolution.test.ts tests/catalog-ingestion-promotion-foundation.test.ts tests/catalog-promotion-product-dedupe.test.ts tests/catalog-promotion-concealer-dedupe.test.ts tests/catalog-promotion-lipstick-dedupe.test.ts tests/catalog-promotion-blush-dedupe.test.ts tests/db-queries-dedupe.test.ts tests/shade-swatch-system.test.ts tests/shade-ui-components.test.tsx",
+    "test:api": "vitest run tests/recommendations-api.test.ts tests/catalog-api-routes.test.ts",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:seed": "tsx prisma/seed.ts",
+    "catalog:ingest": "tsx scripts/catalog-ingest.ts",
+    "catalog:review": "tsx scripts/catalog-review.ts",
+    "catalog:promote": "tsx scripts/catalog-promote.ts",
+    "catalog:rollout:blush": "tsx scripts/catalog-rollout-blush.ts"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.5.0",
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.21.0",
+    "eslint-config-next": "^15.2.0",
+    "postcss": "^8.5.3",
+    "prettier": "^3.5.3",
+    "prettier-plugin-tailwindcss": "^0.6.11",
+    "prisma": "^6.5.0",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}

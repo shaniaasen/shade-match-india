@@ -1,0 +1,288 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Category {
+  FOUNDATION
+  CONCEALER
+  LIPSTICK
+  LIP_LINER
+  BLUSH
+  BLUSH_POWDER
+  BLUSH_CREAM
+  COLOUR_CORRECTOR
+  COMPACT
+}
+
+enum FinishType {
+  DEWY
+  MATTE
+  NATURAL
+  RADIANT
+  SOFT_MATTE
+  SATIN
+}
+
+enum CoverageType {
+  LIGHT
+  MEDIUM
+  BUILDABLE
+  FULL
+}
+
+enum Undertone {
+  WARM
+  NEUTRAL
+  COOL
+  OLIVE
+  GOLDEN
+  PEACH
+  RED_NEUTRAL
+}
+
+enum DepthBand {
+  VERY_LIGHT
+  LIGHT
+  LIGHT_MEDIUM
+  MEDIUM
+  TAN
+  DEEP
+  RICH_DEEP
+}
+
+enum SkinTypeTag {
+  DRY
+  OILY
+  COMBINATION
+  NORMAL
+  SENSITIVE
+}
+
+enum ConcealerUseCase {
+  SKIN_MATCH
+  BRIGHTENING
+  HIGHLIGHTING
+  CORRECTING
+}
+
+enum ConfidenceLabel {
+  EXCELLENT_MATCH
+  STRONG_MATCH
+  CLOSE_MATCH
+  USABLE_ALTERNATIVE
+}
+
+enum CatalogSourceRetailer {
+  NYKAA
+  TIRA
+  SEPHORA_INDIA
+}
+
+enum CatalogReviewStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+model Brand {
+  id               String    @id @default(cuid())
+  name             String
+  slug             String    @unique
+  countryOfOrigin  String?
+  availableInIndia Boolean   @default(true)
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+  products         Product[]
+
+  @@index([availableInIndia])
+}
+
+model Product {
+  id           String        @id @default(cuid())
+  brandId      String
+  name         String
+  slug         String
+  category     Category
+  description  String?
+  finish       FinishType
+  coverage     CoverageType
+  skinTypeTags SkinTypeTag[]
+  formulaNotes String?
+  isActive     Boolean       @default(true)
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+
+  brand  Brand   @relation(fields: [brandId], references: [id], onDelete: Cascade)
+  shades Shade[]
+
+  @@unique([brandId, slug])
+  @@index([category, brandId])
+  @@index([isActive])
+}
+
+model Shade {
+  id                     String            @id @default(cuid())
+  productId              String
+  name                   String
+  code                   String?
+  displayName            String
+  normalizedDepth        Int
+  depthBand              DepthBand?
+  undertone              Undertone
+  colorFamily            String?
+  intensity              Int?
+  oxidizesSlightly       Boolean?
+  sourceNote             String?
+  isExactRetailShadeName Boolean           @default(true)
+  concealerUseCase       ConcealerUseCase?
+  brighteningOffset      Int?
+  isCorrectorLike        Boolean?          @default(false)
+  shadeMetadata          Json?
+  hexApprox              String?
+  isDiscontinued         Boolean           @default(false)
+  notes                  String?
+  createdAt              DateTime          @default(now())
+  updatedAt              DateTime          @updatedAt
+
+  product         Product          @relation(fields: [productId], references: [id], onDelete: Cascade)
+  listings        ProductListing[]
+  outboundMatches ShadeMatch[]     @relation("SourceShade")
+  inboundMatches  ShadeMatch[]     @relation("TargetShade")
+
+  @@unique([productId, name])
+  @@index([productId, normalizedDepth])
+  @@index([undertone])
+  @@index([colorFamily])
+}
+
+model Retailer {
+  id         String   @id @default(cuid())
+  name       String
+  websiteUrl String
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  listings ProductListing[]
+
+  @@unique([name, websiteUrl])
+}
+
+model ProductListing {
+  id             String   @id @default(cuid())
+  shadeId        String
+  retailerId     String
+  productUrl     String
+  priceMrp       Decimal  @db.Decimal(10, 2)
+  priceSale      Decimal? @db.Decimal(10, 2)
+  currency       String   @default("INR")
+  inStock        Boolean  @default(true)
+  lastVerifiedAt DateTime
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  shade    Shade    @relation(fields: [shadeId], references: [id], onDelete: Cascade)
+  retailer Retailer @relation(fields: [retailerId], references: [id], onDelete: Cascade)
+
+  @@unique([shadeId, retailerId])
+  @@index([retailerId])
+}
+
+model ShadeMatch {
+  id               String          @id @default(cuid())
+  sourceShadeId    String
+  targetShadeId    String
+  confidenceScore  Int
+  confidenceLabel  ConfidenceLabel
+  explanation      String
+  matchBasis       Json
+  isManualOverride Boolean         @default(false)
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+
+  sourceShade Shade @relation("SourceShade", fields: [sourceShadeId], references: [id], onDelete: Cascade)
+  targetShade Shade @relation("TargetShade", fields: [targetShadeId], references: [id], onDelete: Cascade)
+
+  @@unique([sourceShadeId, targetShadeId])
+  @@index([sourceShadeId])
+  @@index([targetShadeId])
+}
+
+model CatalogRawRecord {
+  id             String                @id @default(cuid())
+  sourceRetailer CatalogSourceRetailer
+  sourceUrl      String
+  rawBrandName   String?
+  rawProductName String?
+  rawCategory    String?
+  rawShadeName   String?
+  price          Decimal?              @db.Decimal(10, 2)
+  currency       String?
+  imageUrl       String?
+  description    String?
+  scrapedAt      DateTime
+  ingestRunId    String
+  rawPayload     Json?
+  parseVersion   String                @default("v1")
+  createdAt      DateTime              @default(now())
+  updatedAt      DateTime              @updatedAt
+
+  normalizedRecords CatalogNormalizedRecord[]
+
+  @@index([sourceRetailer, ingestRunId])
+  @@index([sourceUrl])
+}
+
+model CatalogNormalizedRecord {
+  id                    String                 @id @default(cuid())
+  rawRecordId           String
+  normalizedBrandName   String
+  normalizedBrandSlug   String
+  normalizedProductName String
+  normalizedProductSlug String
+  normalizedCategory    Category?
+  normalizedShadeName   String
+  normalizedShadeCode   String?
+  inferredUndertone     Undertone?
+  inferredDepthNumber   Int?
+  inferredDepthBand     DepthBand?
+  inferredConcealerUseCase ConcealerUseCase?
+  inferredBrighteningOffset Int?
+  inferredIsCorrectorLike   Boolean?
+  inferredLipstickColorFamily String?
+  inferredLipstickSubFamily   String?
+  inferredLipstickToneDepth   Int?
+  inferredLipstickUndertoneBias Undertone?
+  inferredBlushFormat        String?
+  inferredBlushColorFamily   String?
+  inferredBlushIntensity     Int?
+  inferredBlushUndertoneBias Undertone?
+  finish                FinishType?
+  coverage              CoverageType?
+  duplicateProductKey   String
+  duplicateShadeKey     String
+  sourceConfidence      Float
+  normalizerVersion     String                 @default("v1")
+  reviewStatus          CatalogReviewStatus    @default(PENDING)
+  reviewNotes           String?
+  curatedProductId      String?
+  curatedShadeId        String?
+  winnerSourceRetailer  CatalogSourceRetailer?
+  usedPrimarySource     Boolean?
+  conflictNote          String?
+  promotedAt            DateTime?
+  promotionDecision     String?
+  createdAt             DateTime               @default(now())
+  updatedAt             DateTime               @updatedAt
+
+  rawRecord CatalogRawRecord @relation(fields: [rawRecordId], references: [id], onDelete: Cascade)
+
+  @@index([reviewStatus])
+  @@index([duplicateProductKey])
+  @@index([duplicateShadeKey])
+  @@index([normalizedCategory])
+}

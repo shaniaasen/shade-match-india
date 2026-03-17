@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "url": "https://www.nykaa.com/nykaa-skingenius-sculpting-hydrating-dewy-foundation/p/13007643",
+      "brand": "Nykaa",
+      "productName": "SKINgenius Sculpting & Hydrating Dewy Foundation",
+      "category": "Foundation",
+      "shadeName": "True Tan 04",
+      "price": 389,
+      "currency": "INR",
+      "imageUrl": "https://images.nykaa.com/sample/skingenius-true-tan-04.jpg",
+      "description": "Hydrating dewy buildable coverage foundation",
+      "scrapedAt": "2026-03-15T10:00:00.000Z"
+    },
+    {
+      "url": "https://www.nykaa.com/nykaa-matte-to-last-no-transfer-long-lasting-lipstick/p/20000001",
+      "brand": "Nykaa",
+      "productName": "Matte to Last No Transfer Long Lasting Lipstick",
+      "category": "Lipstick",
+      "shadeName": "Chai",
+      "price": 599,
+      "currency": "INR",
+      "imageUrl": "https://images.nykaa.com/sample/matte-to-last-chai.jpg",
+      "description": "Long lasting matte lipstick",
+      "scrapedAt": "2026-03-15T10:00:00.000Z"
+    }
+  ]
+}

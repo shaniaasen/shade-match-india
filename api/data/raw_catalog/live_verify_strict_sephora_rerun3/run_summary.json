@@ -1,0 +1,16 @@
+{
+  "records_written": 1,
+  "status": "matched",
+  "output_files": {
+    "jsonl": "data/raw_catalog/live_verify_strict_sephora_rerun3/raw_products.jsonl",
+    "json": "data/raw_catalog/live_verify_strict_sephora_rerun3/raw_products.json",
+    "csv": "data/raw_catalog/live_verify_strict_sephora_rerun3/raw_products.csv"
+  },
+  "log_files": {
+    "crawl_log": "data/raw_catalog/live_verify_strict_sephora_rerun3/crawl_log.jsonl",
+    "error_log": "data/raw_catalog/live_verify_strict_sephora_rerun3/crawl_errors.log"
+  },
+  "mode": "live",
+  "grounded_product_name": "Soft Pinch Liquid Blush",
+  "grounded_source": "url-grounded"
+}

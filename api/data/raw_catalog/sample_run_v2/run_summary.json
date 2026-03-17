@@ -1,0 +1,23 @@
+{
+  "records_written": 6,
+  "output_files": {
+    "jsonl": "data/raw_catalog/sample_run_v2/raw_products.jsonl",
+    "json": "data/raw_catalog/sample_run_v2/raw_products.json",
+    "csv": "data/raw_catalog/sample_run_v2/raw_products.csv"
+  },
+  "log_files": {
+    "crawl_log": "data/raw_catalog/sample_run_v2/crawl_log.jsonl",
+    "error_log": "data/raw_catalog/sample_run_v2/crawl_errors.log"
+  },
+  "stats": {
+    "listing_pages_processed": 0,
+    "product_urls_found": 0,
+    "product_pages_scraped": 0,
+    "records_extracted": 6,
+    "records_skipped_existing": 0,
+    "records_missing_variant": 0,
+    "pages_missing_shades": 0,
+    "pages_missing_swatches": 2,
+    "errors": 0
+  }
+}

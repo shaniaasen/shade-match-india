@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-sand-50 text-cocoa-900 antialiased;
+  font-family: var(--font-sans), "Avenir Next", "Segoe UI", sans-serif;
+  background-image:
+    radial-gradient(
+      circle at 14% 0%,
+      rgba(255, 240, 245, 0.8),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 82% 10%,
+      rgba(249, 224, 233, 0.55),
+      transparent 33%
+    );
+}
+
+.card {
+  @apply rounded-2xl border border-sand-200 bg-white shadow-glow;
+}
+
+h1,
+h2.hero-serif,
+h3.hero-serif {
+  font-family: var(--font-serif), Georgia, serif;
+  letter-spacing: 0.01em;
+}
+
+button:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  @apply outline-none ring-2 ring-berry-500 ring-offset-2 ring-offset-sand-50;
+}

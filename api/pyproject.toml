@@ -1,0 +1,32 @@
+[project]
+name = "shade_match_api"
+version = "0.1.0"
+description = "Local python tooling for future retailer connector workflows"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+catalog-scrape = "catalog_scraper.cli:main"
+catalog-scrape-verify-live = "catalog_scraper.verify_live:main"
+catalog-scrape-verify-batch = "catalog_scraper.verify_batch:main"
+
+[project.optional-dependencies]
+dev = [
+  "ruff>=0.11.0",
+  "mypy>=1.15.0",
+  "pytest>=8.3.0"
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_unused_ignores = true
+warn_return_any = true
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

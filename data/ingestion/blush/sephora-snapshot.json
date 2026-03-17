@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "sourceUrl": "https://www.sephora.in/p/rare-soft-pinch-liquid-blush",
+      "brand": "Rare Beauty",
+      "product": "Soft Pinch Liquid Blush",
+      "category": "Liquid Blush",
+      "priceInr": 2590,
+      "details": "Weightless liquid blush",
+      "shades": [
+        "Happy",
+        "Hope",
+        "Joy",
+        "Encourage",
+        "Grace",
+        "Love",
+        "Bliss",
+        "Believe",
+        "Faith",
+        "Worth",
+        "Virtue",
+        "Lucky",
+        "Truth"
+      ]
+    },
+    {
+      "sourceUrl": "https://www.sephora.in/p/rare-soft-pinch-matte-bouncy-blush",
+      "brand": "Rare Beauty",
+      "product": "Soft Pinch Matte Bouncy Blush",
+      "category": "Cream Blush",
+      "priceInr": 2890,
+      "details": "Airy matte bouncy blush",
+      "shades": [
+        "Cheer",
+        "Thrill",
+        "Hopeful",
+        "Alive",
+        "Bold",
+        "Flirty",
+        "Spice"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "total_tested": 4,
+  "matched": 2,
+  "validation_failed": 1,
+  "error_transient": 1,
+  "error_hard": 0,
+  "records": [
+    {
+      "retailer": "SEPHORA_INDIA",
+      "source_url": "https://sephora.in/product/rare-beauty-soft-pinch-liquid-blush-v-worth",
+      "status": "validation_failed",
+      "brand_name": "Rare Beauty",
+      "product_name": "L54 Nx13f2 Apd8l1 4wn Jgymvz Rgu Ela Hbitrj B9peqlxyox Icon Swatch Swatch 840122906077 Rare Beauty Soft Pinch Liquid Blush Worth Textured Swatch 6c394052063214b475d43d95ac8581abf02b572d 1679218397 Jpg",
+      "category": "blush",
+      "variant_name": "Virtue",
+      "price": "3200",
+      "currency": "INR",
+      "mismatch_reasons": ["expected-variant-mismatch"],
+      "validation_signals": {
+        "agreed": [
+          "url-slug",
+          "page-title",
+          "canonical-url",
+          "category-context",
+          "brand"
+        ],
+        "disagreed": ["primary-heading"],
+        "weak": [
+          "structured-product-missing",
+          "primary-heading-product-mismatch"
+        ],
+        "url_evidence_strength": "strong"
+      },
+      "retry_count": 0,
+      "diagnostic_raw_fragment": {
+        "extract": {
+          "brand": "Rare Beauty",
+          "category": "blush",
+          "product_name": "L54 Nx13f2 Apd8l1 4wn Jgymvz Rgu Ela Hbitrj B9peqlxyox Icon Swatch Swatch 840122906077 Rare Beauty Soft Pinch Liquid Blush Worth Textured Swatch 6c394052063214b475d43d95ac8581abf02b572d 1679218397 Jpg",
+          "product_image_url": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494273794/FIsc826yKd-000000000494273794_8.jpg",
+          "price": 3200,
+          "currency": "INR",
+          "finish_text": "Matte, Radiant",
+          "texture_text": "Liquid",
+          "coverage_text": "Buildable",
+          "format_text": "Liquid",
+          "shades": [
+            {
+              "name": "Virtue"
+            }
+          ]
+        },
+        "metadata": {
+          "ogUrl": "https://sephora.in/product/rare-beauty-soft-pinch-liquid-blush-v-worth",
+          "reviewCount": ["33855", "33855"],
+          "ogSiteName": "Sephora India",
+          "ogDescription": "SEPHORA EXCLUSIVE",
+          "ogImage": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494273794/cCpYtMjfFC-000000000494273794_1.png",
+          "og:description": "SEPHORA EXCLUSIVE",
+          "twitter:title": "Soft Pinch Liquid Blush • Worth",
+          "ogTitle": "Soft Pinch Liquid Blush • Worth",
+          "og:type": "product",
+          "theme-color": ["#000", "#000", "#080808"],
+          "title": "Soft Pinch Liquid Blush • Worth",
+          "twitter:description": "SEPHORA EXCLUSIVE",
+          "og:title": "Soft Pinch Liquid Blush • Worth",
+          "description": "SEPHORA EXCLUSIVE",
+          "og:image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494273794/cCpYtMjfFC-000000000494273794_1.png",
+          "ahrefs-site-verification": "8fd0bc49d8b5e677c269c63c354380428d5bef1d6f9ae62f455ba058ad8b4d01",
+          "bestRating": ["5", "5"],
+          "og:site_name": "Sephora India",
+          "twitter:image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494273794/cCpYtMjfFC-000000000494273794_1.png",
+          "og:url": "https://sephora.in/product/rare-beauty-soft-pinch-liquid-blush-v-worth",
+          "viewport": "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=yes",
+          "language": "en",
+          "favicon": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/company/5842/applications/6523fa5f41f4eb4c10a1d869/application/pictures/favicon/resize-h:48,w:48/t5o2WKh8N-Sephora-India.png",
+          "scrapeId": "019cf828-3789-7708-bc37-7d6988d1c2f2",
+          "sourceURL": "https://sephora.in/product/rare-beauty-soft-pinch-liquid-blush-v-worth",
+          "url": "https://sephora.in/product/rare-beauty-soft-pinch-liquid-blush-v-worth",
+          "statusCode": 200,
+          "contentType": "text/html; charset=utf-8",
+          "proxyUsed": "basic",
+          "cacheState": "hit",
+          "cachedAt": "2026-03-16T19:08:38.057Z",
+          "creditsUsed": 5,
+          "concurrencyLimited": false
+        },
+        "structured_product_name": null
+      }
+    },
+    {
+      "retailer": "SEPHORA_INDIA",
+      "source_url": "https://sephora.in/product/rare-beauty-soft-pinch-liquid-blush-v-believe",
+      "status": "error_transient",
+      "brand_name": null,
+      "product_name": null,
+      "category": null,
+      "variant_name": null,
+      "price": null,
+      "currency": null,
+      "mismatch_reasons": [
+        "request-failure:Timeout for /scrape: The read operation timed out"
+      ],
+      "validation_signals": {},
+      "retry_count": 0,
+      "diagnostic_raw_fragment": null
+    },
+    {
+      "retailer": "NYKAA",
+      "source_url": "https://www.nykaa.com/nykaa-skingenius-sculpting-hydrating-foundation/p/188754?productId=188754&pps=2&skuId=188756",
+      "status": "matched",
+      "brand_name": "Nykaa",
+      "product_name": "Nykaa SKINgenius Sculpting & Hydrating Dewy Foundation For Dry Skin - Almond Beige - 02",
+      "category": "Foundation",
+      "variant_name": "Almond Beige 02",
+      "price": "389",
+      "currency": "₹",
+      "mismatch_reasons": [],
+      "validation_signals": {
+        "agreed": [
+          "page-title",
+          "primary-heading",
+          "canonical-url",
+          "brand",
+          "variant-query-skuId"
+        ],
+        "disagreed": [],
+        "weak": [
+          "url-slug",
+          "url-slug-product-mismatch",
+          "structured-product-missing",
+          "id-style-pdp-url"
+        ],
+        "url_evidence_strength": "weak"
+      },
+      "retry_count": 0,
+      "diagnostic_raw_fragment": null
+    },
+    {
+      "retailer": "NYKAA",
+      "source_url": "https://www.nykaa.com/nykaa-skingenius-sculpting-hydrating-foundation/p/188754?productId=188754&pps=2&skuId=188758",
+      "status": "matched",
+      "brand_name": "Nykaa",
+      "product_name": "Nykaa SKINgenius Sculpting & Hydrating Dewy Foundation For Dry Skin - True Tan- 04",
+      "category": "Foundation",
+      "variant_name": "True Tan 04",
+      "price": "389",
+      "currency": "₹",
+      "mismatch_reasons": [],
+      "validation_signals": {
+        "agreed": [
+          "page-title",
+          "primary-heading",
+          "canonical-url",
+          "brand",
+          "variant-query-skuId"
+        ],
+        "disagreed": [],
+        "weak": [
+          "url-slug",
+          "url-slug-product-mismatch",
+          "structured-product-missing",
+          "id-style-pdp-url"
+        ],
+        "url_evidence_strength": "weak"
+      },
+      "retry_count": 0,
+      "diagnostic_raw_fragment": null
+    }
+  ]
+}

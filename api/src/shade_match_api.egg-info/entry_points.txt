@@ -1,0 +1,3 @@
+[console_scripts]
+catalog-scrape = catalog_scraper.cli:main
+catalog-scrape-verify-live = catalog_scraper.verify_live:main

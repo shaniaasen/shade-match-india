@@ -1,0 +1,4 @@
+retailer,source_url,brand_name,category,product_name,variant_name,product_image_url,shade_swatch_image_url,shade_swatch_hex,price,currency,finish_text,texture_text,coverage_text,format_text,scraped_at
+NYKAA,https://www.nykaa.com/kay-beauty-creme-blush/p/4,,,Creme Blush,,,,,,,,,,,2026-03-16T16:32:55.096338+00:00
+TIRA,https://www.tirabeauty.com/p/fenty-cheeks-out-freestyle-cream-blush,,,Cheeks Out Freestyle Cream Blush,,,,,,,,,,,2026-03-16T16:32:55.096358+00:00
+SEPHORA_INDIA,https://www.sephora.in/p/rare-soft-pinch-liquid-blush,,,Soft Pinch Liquid Blush,,,,,,,,,,,2026-03-16T16:32:55.096365+00:00

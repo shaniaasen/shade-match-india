@@ -1,0 +1,66 @@
+{
+  "total_tested": 2,
+  "matched": 2,
+  "validation_failed": 0,
+  "errors": 0,
+  "records": [
+    {
+      "retailer": "TIRA",
+      "source_url": "https://www.tirabeauty.com/product/maybelline-new-york-superstay-vinyl-ink-liquid-lipstick---witty-42ml-xatisywytbm",
+      "status": "matched",
+      "brand_name": "Maybelline New York",
+      "product_name": "Superstay Vinyl Ink Liquid Lipstick Witty 42ml Xatisywytbm",
+      "category": "lipstick",
+      "variant_name": "Witty",
+      "price": "679",
+      "currency": "₹",
+      "mismatch_reasons": [],
+      "validation_signals": {
+        "agreed": [
+          "url-slug",
+          "page-title",
+          "primary-heading",
+          "canonical-url",
+          "category-context",
+          "brand"
+        ],
+        "disagreed": [],
+        "weak": [
+          "structured-product-missing"
+        ],
+        "url_evidence_strength": "strong"
+      },
+      "retry_count": 2,
+      "diagnostic_raw_fragment": null
+    },
+    {
+      "retailer": "TIRA",
+      "source_url": "https://www.tirabeauty.com/product/m-a-c-macximal-matte-mini-lipstick-mehr-1-8-g-7596551",
+      "status": "matched",
+      "brand_name": "M.A.C",
+      "product_name": "Macximal Matte Mini Lipstick Mehr 1 8 G 7596551",
+      "category": "lipstick",
+      "variant_name": "Mehr",
+      "price": "1150",
+      "currency": "₹",
+      "mismatch_reasons": [],
+      "validation_signals": {
+        "agreed": [
+          "url-slug",
+          "page-title",
+          "primary-heading",
+          "canonical-url",
+          "category-context",
+          "brand"
+        ],
+        "disagreed": [],
+        "weak": [
+          "structured-product-missing"
+        ],
+        "url_evidence_strength": "strong"
+      },
+      "retry_count": 1,
+      "diagnostic_raw_fragment": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: shade_match_api
+Version: 0.1.0
+Summary: Local python tooling for future retailer connector workflows
+Requires-Python: >=3.10
+Provides-Extra: dev
+Requires-Dist: ruff>=0.11.0; extra == "dev"
+Requires-Dist: mypy>=1.15.0; extra == "dev"
+Requires-Dist: pytest>=8.3.0; extra == "dev"

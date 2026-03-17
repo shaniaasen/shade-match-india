@@ -1,0 +1,3 @@
+retailer,source_url,status,brand_name,product_name,category,variant_name,price,currency,mismatch_reasons,retry_count
+TIRA,https://www.tirabeauty.com/product/maybelline-new-york-superstay-vinyl-ink-liquid-lipstick---witty-42ml-xatisywytbm,matched,Maybelline New York,Superstay Vinyl Ink Liquid Lipstick Witty 42ml Xatisywytbm,lipstick,Witty,679,₹,,2
+TIRA,https://www.tirabeauty.com/product/m-a-c-macximal-matte-mini-lipstick-mehr-1-8-g-7596551,matched,M.A.C,Macximal Matte Mini Lipstick Mehr 1 8 G 7596551,lipstick,Mehr,1150,₹,,1

@@ -1,0 +1,13 @@
+{
+  "records_written": 1,
+  "output_files": {
+    "jsonl": "data/raw_catalog/live_verify_real/raw_products.jsonl",
+    "json": "data/raw_catalog/live_verify_real/raw_products.json",
+    "csv": "data/raw_catalog/live_verify_real/raw_products.csv"
+  },
+  "log_files": {
+    "crawl_log": "data/raw_catalog/live_verify_real/crawl_log.jsonl",
+    "error_log": "data/raw_catalog/live_verify_real/crawl_errors.log"
+  },
+  "mode": "live"
+}

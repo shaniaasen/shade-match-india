@@ -1,0 +1,114 @@
+{
+  "products": [
+    {
+      "productUrl": "https://www.tirabeauty.com/p/kiko-smart-colour-blush",
+      "brandName": "KIKO Milano",
+      "title": "Smart Colour Blush",
+      "categoryLabel": "Powder Blush",
+      "salePrice": 1190,
+      "currencyCode": "INR",
+      "claims": "Velvety powder blush",
+      "variants": [
+        "01 Biscuit Rose",
+        "03 Coral Pink",
+        "05 Coral",
+        "08 Mauve",
+        "11 Brick Rose"
+      ]
+    },
+    {
+      "productUrl": "https://www.tirabeauty.com/p/kiko-velvet-touch-cream-blush-stick",
+      "brandName": "KIKO Milano",
+      "title": "Velvet Touch Creamy Stick Blush",
+      "categoryLabel": "Cream Blush",
+      "salePrice": 1490,
+      "currencyCode": "INR",
+      "claims": "Cream blush stick",
+      "variants": ["03 Golden Peach", "05 Rosy Brown", "06 Mauve", "08 Crimson"]
+    },
+    {
+      "productUrl": "https://www.tirabeauty.com/p/kiro-luminous-blush-duo",
+      "brandName": "Kiro",
+      "title": "Luminous Blush Duo",
+      "categoryLabel": "Cream Blush",
+      "salePrice": 995,
+      "currencyCode": "INR",
+      "claims": "Cream blush with luminous finish",
+      "variants": ["Pink Nectar", "Coral Nectar", "Rose Nectar", "Berry Nectar"]
+    },
+    {
+      "productUrl": "https://www.tirabeauty.com/p/kiro-fresh-flush-liquid-blush",
+      "brandName": "Kiro",
+      "title": "Fresh Flush Liquid Blush",
+      "categoryLabel": "Liquid Blush",
+      "salePrice": 1095,
+      "currencyCode": "INR",
+      "claims": "Buildable liquid blush tint",
+      "variants": ["Peach Mist", "Rose Mist", "Coral Mist", "Plum Mist"]
+    },
+    {
+      "productUrl": "https://www.tirabeauty.com/p/fenty-cheeks-out-freestyle-cream-blush",
+      "brandName": "Fenty Beauty",
+      "title": "Cheeks Out Freestyle Cream Blush",
+      "categoryLabel": "Cream Blush",
+      "salePrice": 2390,
+      "currencyCode": "INR",
+      "claims": "Cream blush",
+      "variants": [
+        "Petal Poppin",
+        "Summertime Wine",
+        "Fuego Flush",
+        "Drama Cla$$",
+        "Rose Latte",
+        "Cool Berry"
+      ]
+    },
+    {
+      "productUrl": "https://www.tirabeauty.com/p/fenty-cheeks-suede-powder-blush",
+      "brandName": "Fenty Beauty",
+      "title": "Cheeks Suede Powder Blush",
+      "categoryLabel": "Powder Blush",
+      "salePrice": 2790,
+      "currencyCode": "INR",
+      "claims": "Soft matte powder blush",
+      "variants": [
+        "Petal Poppin Suede",
+        "Strawberry Drip",
+        "Coral Cue",
+        "Mauve Muse",
+        "Ruby Rich"
+      ]
+    },
+    {
+      "productUrl": "https://www.tirabeauty.com/p/sugar-blush-crush",
+      "brandName": "SUGAR",
+      "title": "Blush Crush",
+      "categoryLabel": "Powder Blush",
+      "salePrice": 699,
+      "currencyCode": "INR",
+      "claims": "Matte powder blush",
+      "variants": [
+        "Mauve Marvel",
+        "Coral Climax",
+        "Peach Peak",
+        "Rose Riot",
+        "Berry Boss"
+      ]
+    },
+    {
+      "productUrl": "https://www.tirabeauty.com/p/sugar-contour-de-force-mini-blush",
+      "brandName": "SUGAR",
+      "title": "Contour De Force Mini Blush",
+      "categoryLabel": "Powder Blush",
+      "salePrice": 399,
+      "currencyCode": "INR",
+      "claims": "Blendable compact blush",
+      "variants": [
+        "Peach Peak 01",
+        "Rose Rush 02",
+        "Mauve Drive 03",
+        "Wine Shot 04"
+      ]
+    }
+  ]
+}

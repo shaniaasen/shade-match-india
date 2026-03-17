@@ -1,0 +1,286 @@
+{
+  "products": [
+    {
+      "url": "https://www.nykaa.com/nykaa-cosmetics-get-cheeky-powder-blush/p/1",
+      "brand": "Nykaa Cosmetics",
+      "productName": "Get Cheeky! Powder Blush",
+      "category": "Powder Blush",
+      "price": 399,
+      "currency": "INR",
+      "description": "Soft matte powder blush",
+      "shades": [
+        "Coral Crush",
+        "Rose Bloom",
+        "Peach Pop",
+        "Berry Burst",
+        "Toasted Terracotta",
+        "Mauve Moment"
+      ]
+    },
+    {
+      "url": "https://www.nykaa.com/nykaa-cosmetics-flushd-liquid-blush/p/101",
+      "brand": "Nykaa Cosmetics",
+      "productName": "Flushd Liquid Blush",
+      "category": "Liquid Blush",
+      "price": 499,
+      "currency": "INR",
+      "description": "Sheer buildable liquid blush tint",
+      "shades": [
+        "Pink Souffle",
+        "Peach Spritz",
+        "Rosy Ripple",
+        "Berry Splash",
+        "Apricot Dew"
+      ]
+    },
+    {
+      "url": "https://www.nykaa.com/mac-powder-blush/p/2",
+      "brand": "M.A.C",
+      "productName": "Powder Blush",
+      "category": "Powder Blush",
+      "price": 2500,
+      "currency": "INR",
+      "description": "Silky satin powder blush",
+      "shades": [
+        "Warm Soul",
+        "Melba",
+        "Fleur Power",
+        "Desert Rose",
+        "Peaches",
+        "Raizin"
+      ]
+    },
+    {
+      "url": "https://www.nykaa.com/mac-glow-play-blush/p/102",
+      "brand": "M.A.C",
+      "productName": "Glow Play Blush",
+      "category": "Cream Blush",
+      "price": 2800,
+      "currency": "INR",
+      "description": "Bouncy luminous cream blush",
+      "shades": [
+        "Rosy Does It",
+        "Blush Please",
+        "Pinch Of Marrakesh",
+        "Totally Synced",
+        "Cheer Up"
+      ]
+    },
+    {
+      "url": "https://www.nykaa.com/elf-putty-blush/p/3",
+      "brand": "e.l.f. Cosmetics",
+      "productName": "Putty Blush",
+      "category": "Cream Blush",
+      "price": 850,
+      "currency": "INR",
+      "description": "Creamy putty blush",
+      "shades": [
+        "Bora Bora",
+        "Turks and Caicos",
+        "Maldives",
+        "Tahiti",
+        "Bahamas",
+        "Fiji"
+      ]
+    },
+    {
+      "url": "https://www.nykaa.com/elf-camo-liquid-blush/p/103",
+      "brand": "e.l.f. Cosmetics",
+      "productName": "Camo Liquid Blush",
+      "category": "Liquid Blush",
+      "price": 899,
+      "currency": "INR",
+      "description": "Long-wear liquid blush",
+      "shades": [
+        "Dusty Rosé",
+        "Suave Mauve",
+        "Pinky Promise",
+        "Coral Crush",
+        "Bold-Faced Lilac"
+      ]
+    },
+    {
+      "url": "https://www.nykaa.com/kay-beauty-creme-blush/p/4",
+      "brand": "Kay Beauty",
+      "productName": "Creme Blush",
+      "category": "Cream Blush",
+      "price": 899,
+      "currency": "INR",
+      "description": "Dewy creme blush",
+      "shades": [
+        "Soft Flush",
+        "Rosy Romance",
+        "Peach Aura",
+        "Sweet Salmon",
+        "Dusty Rose",
+        "Bold Wine"
+      ]
+    },
+    {
+      "url": "https://www.nykaa.com/kay-beauty-soft-blur-blush/p/104",
+      "brand": "Kay Beauty",
+      "productName": "Soft Blur Blush",
+      "category": "Powder Blush",
+      "price": 949,
+      "currency": "INR",
+      "description": "Soft-focus powder blush",
+      "shades": [
+        "Rose Veil",
+        "Peach Cloak",
+        "Mauve Haze",
+        "Coral Bloom",
+        "Warm Nude"
+      ]
+    },
+    {
+      "url": "https://www.nykaa.com/charlotte-tilbury-cheek-to-chic/p/5",
+      "brand": "Charlotte Tilbury",
+      "productName": "Cheek To Chic Blusher",
+      "category": "Powder Blush",
+      "price": 4500,
+      "currency": "INR",
+      "description": "Luminous powder blush",
+      "shades": ["Pillow Talk", "Love Glow", "Ecstasy", "Walk Of No Shame"]
+    },
+    {
+      "url": "https://www.nykaa.com/charlotte-tilbury-matte-beauty-blush-wand/p/105",
+      "brand": "Charlotte Tilbury",
+      "productName": "Matte Beauty Blush Wand",
+      "category": "Liquid Blush",
+      "price": 3600,
+      "currency": "INR",
+      "description": "Matte liquid blush wand",
+      "shades": ["Pillow Talk Pink Pop", "Peach Pop", "Berry Pop", "Dream Pop"]
+    },
+    {
+      "url": "https://www.nykaa.com/dior-rosy-glow/p/6",
+      "brand": "Dior",
+      "productName": "Rosy Glow Blush",
+      "category": "Powder Blush",
+      "price": 4600,
+      "currency": "INR",
+      "description": "Color-reviving powder blush",
+      "shades": ["001 Pink", "004 Coral", "012 Rosewood", "015 Cherry"]
+    },
+    {
+      "url": "https://www.nykaa.com/dior-backstage-rosy-glow-stick/p/106",
+      "brand": "Dior",
+      "productName": "Backstage Rosy Glow Stick",
+      "category": "Cream Blush",
+      "price": 4400,
+      "currency": "INR",
+      "description": "Cream blush stick",
+      "shades": ["Pink Halo", "Coral Halo", "Berry Halo"]
+    },
+    {
+      "url": "https://www.nykaa.com/huda-beauty-glo-wish-blush/p/7",
+      "brand": "Huda Beauty",
+      "productName": "GloWish Cheeky Blush Powder",
+      "category": "Powder Blush",
+      "price": 2500,
+      "currency": "INR",
+      "description": "Radiant powder blush",
+      "shades": ["Berry Juicy", "Milky Rose", "Caring Coral", "Healthy Peach"]
+    },
+    {
+      "url": "https://www.nykaa.com/huda-beauty-blush-filter-liquid-blush/p/107",
+      "brand": "Huda Beauty",
+      "productName": "Blush Filter Liquid Blush",
+      "category": "Liquid Blush",
+      "price": 2600,
+      "currency": "INR",
+      "description": "Blur-effect liquid blush",
+      "shades": [
+        "Bubblegum",
+        "Strawberry Cream",
+        "Peach Sorbet",
+        "Sunset Lychee"
+      ]
+    },
+    {
+      "url": "https://www.nykaa.com/mars-flush-of-love-cream-blush/p/8",
+      "brand": "MARS",
+      "productName": "Flush of Love Cream Blush",
+      "category": "Cream Blush",
+      "price": 349,
+      "currency": "INR",
+      "description": "Cream blush tint",
+      "shades": ["Peach Punch", "Berry Kiss", "Terracotta Kiss", "Rosy Crush"]
+    },
+    {
+      "url": "https://www.nykaa.com/mars-blush-stick/p/108",
+      "brand": "MARS",
+      "productName": "Blush Stick",
+      "category": "Cream Blush",
+      "price": 399,
+      "currency": "INR",
+      "description": "Cream blush stick",
+      "shades": ["Candy Pink", "Coral Melt", "Nude Flush", "Wine Touch"]
+    },
+    {
+      "url": "https://www.nykaa.com/maybelline-fit-me-blush/p/9",
+      "brand": "Maybelline New York",
+      "productName": "Fit Me Blush",
+      "category": "Powder Blush",
+      "price": 499,
+      "currency": "INR",
+      "description": "Smooth powder blush",
+      "shades": ["Peach", "Rosy Nude", "Coral", "Mauve"]
+    },
+    {
+      "url": "https://www.nykaa.com/maybelline-sunkisser-liquid-blush/p/109",
+      "brand": "Maybelline New York",
+      "productName": "Sunkisser Liquid Blush",
+      "category": "Liquid Blush",
+      "price": 699,
+      "currency": "INR",
+      "description": "Glow liquid blush tint",
+      "shades": [
+        "City Sizzle",
+        "Midtown Peach",
+        "Uptown Rose",
+        "Downtown Berry"
+      ]
+    },
+    {
+      "url": "https://www.nykaa.com/nars-blush/p/10",
+      "brand": "NARS",
+      "productName": "Blush",
+      "category": "Powder Blush",
+      "price": 3800,
+      "currency": "INR",
+      "description": "Satin powder blush",
+      "shades": ["Orgasm", "Dolce Vita", "Torrid", "Deep Throat", "Sin"]
+    },
+    {
+      "url": "https://www.nykaa.com/nars-air-matte-blush/p/110",
+      "brand": "NARS",
+      "productName": "Air Matte Blush",
+      "category": "Cream Blush",
+      "price": 3400,
+      "currency": "INR",
+      "description": "Cloud-soft matte cream blush",
+      "shades": ["Rush", "Freedom", "Hushed", "Scandalous"]
+    },
+    {
+      "url": "https://www.nykaa.com/renee-cheek-halo/p/11",
+      "brand": "RENEE",
+      "productName": "Cheek Halo Liquid Blush",
+      "category": "Liquid Blush",
+      "price": 499,
+      "currency": "INR",
+      "description": "Lightweight liquid blush",
+      "shades": ["Peach Beam", "Rose Beam", "Coral Beam", "Berry Beam"]
+    },
+    {
+      "url": "https://www.nykaa.com/renee-cream-blush-stick/p/111",
+      "brand": "RENEE",
+      "productName": "Cream Blush Stick",
+      "category": "Cream Blush",
+      "price": 549,
+      "currency": "INR",
+      "description": "Blendable cream blush stick",
+      "shades": ["Soft Pink", "Warm Peach", "Mauve Muse", "Wine Bloom"]
+    }
+  ]
+}
